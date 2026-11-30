@@ -50,7 +50,7 @@
 <main>
   <div class="brand">Hatchbox Games</div>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective 21 November 2026 (online play and friends added to section 4; first version 22 October 2026). Applies to every Android game published by Hatchbox Games on Google Play ("we", "us").</p>
+  <p class="meta">Effective 30 November 2026 (anonymous game statistics, friend invites and reminders added to sections 4 and 5; online play added 21 November 2026; first version 22 October 2026). Applies to every Android game published by Hatchbox Games on Google Play ("we", "us").</p>
 
   <ul class="apps" aria-label="Games covered by this policy">
     <li>Maze Raiders <code>com.hatchbox.mazeraiders</code></li>
@@ -86,7 +86,8 @@
       <li>Online play (Maze Raiders) runs on Photon's game servers. Our own small server keeps only the online leaderboard and match counts (your in-game name, an anonymous ID made by the game, and your online results). See section 4.</li>
       <li>The free games show ads through Google AdMob, which uses your device's advertising ID.</li>
       <li>Optional purchases are handled by Google Play. We never see your payment details.</li>
-      <li>We do not sell your data and we use no analytics or tracking tools of our own.</li>
+      <li>Maze Raiders sends anonymous game statistics to our own server (an anonymous device code, phone model, country from your phone's language, and how you play: matches, sessions, ads, speed). No name, email or IP address. See section 4.</li>
+      <li>We do not sell your data and we use no third-party analytics or tracking tools.</li>
     </ul>
   </div>
 
@@ -119,7 +120,9 @@
     <h2>4. Online play and the online leaderboard (Maze Raiders)</h2>
     <p><strong>Live matches (Photon Realtime).</strong> When you press PLAY ONLINE, the game connects to Photon Realtime, a multiplayer service run by Exit Games GmbH (Germany), on its European servers. To play a match, the game sends through Photon to the other player: your in-game name, country flag, trophy count, hero, skin and hero level, and during the match your controls and the game state (positions, cores, scores). Photon also receives your IP address and assigns a random, temporary player ID for the connection. We do not send Photon your advertising ID, email or any account. The connection is encrypted (secure WebSocket, TLS). The room and its data exist only while the match runs. Photon processes connection data under its own <a href="https://www.photonengine.com/terms/privacyandcookiepolicy" target="_blank" rel="noopener">privacy and cookie policy</a>.</p>
     <p><strong>Online leaderboard and service statistics (our server).</strong> After a match against a real player, the game sends to our server at mb-brands.com (HTTPS): your in-game name, country flag, an anonymous random ID created by the game on your phone, your cores in that match, whether you won, and the match length. We use it to show the online top list. The game also sends anonymous counts (how many matches were played, and how many players were online when the service was full) so we know when to add capacity. Our server keeps a salted, one-way hash of your IP address for up to 48 hours only to limit abuse; it does not store the IP address itself. When no real player is free, you may be matched with a computer rival; those matches are only counted, never sent to the leaderboard.</p>
-    <p><strong>Friends and usernames (optional).</strong> If you open Play with Friends, you can pick a unique username. Our server stores that username, your country flag and a one-way hash of a random secret the game creates on your phone (so only your phone can use your username); it never receives a device ID or advertising ID. Other players can find you by your username to add you as a friend. Your friends list is kept on your phone. When you invite a friend to a match, our server keeps the invite (your username, theirs, and a private match code) so their game can show it; invites are deleted after one day.</p>
+    <p><strong>Friends and usernames (optional).</strong> If you open Play with Friends, you can pick a unique username. Our server stores that username, your country flag and a one-way hash of a random secret the game creates on your phone (so only your phone can use your username). It never receives your advertising ID. Other players can find you by your username to add you as a friend. Your friends list is kept on your phone. When you invite a friend to a match, our server keeps the invite (your username, theirs, and a private match code) so their game can show it; invites are deleted after one day.</p>
+    <p><strong>Friend invites (Maze Raiders).</strong> If you share an invite link, the link carries your username so the new player's game can tell our server who invited them; the reward is given after the new player finishes a first match. To stop one phone from claiming many rewards, the game sends a one-way, app-specific hash of the phone's Android ID (the raw ID never leaves the phone and it is not the advertising ID). Our server keeps that hash with the invite record and limits claims per network per day using the 48-hour salted IP hash described above.</p>
+    <p><strong>Anonymous game statistics (Maze Raiders).</strong> To see where the game is too hard, too slow or boring, the game sends our server (HTTPS) small events in batches: when a session starts and ends, the first race, each match (mode, hero, win or loss, score, length, quit), ads shown or missed, rewarded videos watched, invites shared, the shop opened and purchases (product only), game errors, and the frame rate and loading time. Each batch is tagged with an anonymous device code (the same one-way hash as above; on the web, a random code), the install date, the app version, the phone model and a country code taken from your phone's language setting. It contains no name, username, email, advertising ID or IP address. We only look at totals (for example how many new players come back the next day). Events are deleted after 180 days.</p>
     <p><strong>Friend Challenge.</strong> If you tap "Challenge a friend", the game builds a short code (arena, rival, difficulty, your score and in-game name) and opens your phone's share sheet. You choose the app and the person; we do not receive that message.</p>
     <p>Google Play Games leaderboards are not switched on. If a future update adds them, we will update this page first.</p>
   </section>
@@ -129,6 +132,7 @@
     <ul>
       <li><strong>Internet and network state</strong>: to load ads, talk to Google Play, and play online (Photon) and show the online leaderboard (our server).</li>
       <li><strong>Billing</strong>: to offer in-app purchases through Google Play.</li>
+      <li><strong>Notifications (Maze Raiders, optional)</strong>: if you allow it, the game reminds you when a chest has opened or a daily gift is ready (one reminder a day at most). The reminders are set on your phone; no data is sent for them. You can turn them off in Android Settings.</li>
       <li><strong>Advertising ID and ad services</strong>: used by the Google Mobile Ads SDK as described in section 2.</li>
       <li><strong>Wake lock and foreground service</strong>: declared by Google libraries inside the ads SDK for short scheduled tasks. The games do not track you in the background.</li>
     </ul>
@@ -146,6 +150,8 @@
           <tr><td>In-game name, flag, trophies, hero, match controls and game state, IP address, temporary player ID (only when you play online)</td><td>Photon Realtime (Exit Games GmbH)</td><td>Run the live match</td><td>The other player in your match (name, flag, trophies, hero, gameplay); Photon as service provider</td></tr>
           <tr><td>In-game name, flag, anonymous game ID, online match results (only after an online match against a real player)</td><td>Hatchbox Games server (mb-brands.com)</td><td>Online leaderboard</td><td>Other players see your name, flag, wins and best score</td></tr>
           <tr><td>Username, country flag, hashed game secret; match invites (deleted after 1 day) (only if you use Play with Friends)</td><td>Hatchbox Games server (mb-brands.com)</td><td>Find and invite friends</td><td>Players who search for your username or receive your invite</td></tr>
+          <tr><td>Anonymous game statistics: device code (one-way hash), install date, app version, phone model, country code from the phone language, gameplay and ad events, errors, frame rate (Maze Raiders)</td><td>Hatchbox Games server (mb-brands.com)</td><td>Improve the game (difficulty, speed, retention); deleted after 180 days</td><td>No one</td></tr>
+          <tr><td>One-way hash of the Android ID with friend-invite records (Maze Raiders, only when an invite is used)</td><td>Hatchbox Games server (mb-brands.com)</td><td>Prevent invite-reward fraud</td><td>No one</td></tr>
           <tr><td>Anonymous match counts and players-online counts; salted IP hash (48 hours)</td><td>Hatchbox Games server (mb-brands.com)</td><td>Capacity planning, abuse limits</td><td>No one</td></tr>
         </tbody>
       </table>
@@ -160,7 +166,7 @@
 
   <section>
     <h2>8. Keeping and deleting data</h2>
-    <p>The save on your phone stays until you clear the app's data or uninstall the game. Data collected by Google is kept under Google's own retention policies. Online match data on Photon is not kept by us after the match ends. Your online leaderboard entry (in-game name, flag, anonymous ID and results) and your username stay until you ask us to delete them: write to the support email below with your in-game name or username and we will remove them. Match invites are deleted after one day. The salted IP hash used against abuse is deleted after 48 hours. We will also gladly help you with a request to Google.</p>
+    <p>The save on your phone stays until you clear the app's data or uninstall the game. Data collected by Google is kept under Google's own retention policies. Online match data on Photon is not kept by us after the match ends. Your online leaderboard entry (in-game name, flag, anonymous ID and results) and your username stay until you ask us to delete them: write to the support email below with your in-game name or username and we will remove them. Match invites are deleted after one day. Anonymous game statistics are deleted after 180 days; to remove them sooner, write to us and we will delete all statistics of your phone's code (Settings shows it under Privacy). The salted IP hash used against abuse is deleted after 48 hours. We will also gladly help you with a request to Google.</p>
   </section>
 
   <section>
