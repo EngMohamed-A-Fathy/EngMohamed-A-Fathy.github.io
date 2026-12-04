@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ludo Sultans: join my room</title>
+<meta property="og:title" content="🎲 Play Ludo with me! / تعال العب لودو معي!">
+<meta property="og:description" content="Tap to join my Ludo Sultans room · اضغط لتدخل غرفتي في لودو السلاطين">
+<style>
+:root{color-scheme:dark}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#1a0f2e;background:radial-gradient(circle at 50% 20%,#3b2160,#140b24);font-family:system-ui,Segoe UI,Roboto,Tahoma,sans-serif;color:#fff;text-align:center;padding:16px;box-sizing:border-box}
+.c{max-width:380px;width:100%}
+h1{font-size:26px;margin:8px 0}.ar{direction:rtl;font-size:20px;margin:4px 0 16px}
+.code{font:700 34px/1 monospace;letter-spacing:6px;background:#0008;border:2px solid #ffd25a;border-radius:14px;padding:14px;margin:10px 0 18px;color:#ffd25a}
+a.b{display:block;background:#2fbf5b;color:#fff;font-weight:700;font-size:20px;text-decoration:none;border-radius:16px;padding:16px;margin:10px 0;box-shadow:0 4px 0 #1b7d39}
+a.s{background:#3a7bd5;box-shadow:0 4px 0 #234e8c;font-size:17px}
+p{opacity:.8;font-size:14px}
+</style></head><body><div class="c">
+<div style="font-size:64px">🎲</div>
+<h1>Join my Ludo room!</h1><div class="ar">تعال العب لودو معي!</div>
+<div class="code" id="code">-----</div>
+<a class="b" id="open" href="#">▶ Open Ludo Sultans · افتح اللعبة</a>
+<a class="b s" id="get" href="https://play.google.com/store/apps/details?id=com.hatchbox.ludosultans">Get it on Google Play · حمّلها</a>
+<p>Don't have the game? Install it: you join the room after the first start.<br><span dir="rtl">ما عندك اللعبة؟ حمّلها وستدخل الغرفة بعد أول تشغيل.</span></p>
+</div>
+<script>
+(function () {
+  var m = /[?&]r=([A-Za-z0-9]{5})/.exec(location.search), c = m ? m[1].toUpperCase() : '';
+  var P = 'com.hatchbox.ludosultans', play = 'https://play.google.com/store/apps/details?id=' + P + (c ? '&referrer=' + encodeURIComponent('room=' + c + '&utm_source=room_link') : '');
+  document.getElementById('get').href = play;
+  if (!c) { document.getElementById('code').textContent = '🎲'; document.getElementById('open').href = play; return; }
+  document.getElementById('code').textContent = c;
+  var intent = 'intent://room/' + c + '#Intent;scheme=ludosultans;package=' + P + ';S.browser_fallback_url=' + encodeURIComponent(play) + ';end';
+  var isAndroid = /Android/i.test(navigator.userAgent);
+  document.getElementById('open').href = isAndroid ? intent : play;
+  if (isAndroid) setTimeout(function () { location.href = intent; }, 250);
+})();
+</script></body></html>
