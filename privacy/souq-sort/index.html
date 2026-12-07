@@ -32,13 +32,19 @@ h1{font-size:1.6em;margin:.2em 0}h2{font-size:1.15em;margin-top:1.6em}
 <p>The game is free and shows ads through Google AdMob: rewarded videos that you choose to watch, and occasional full-screen ads between levels. Ads are limited to content suitable for teens. To show and measure ads and to prevent fraud, the Google Mobile Ads SDK collects and shares with Google: the Android advertising ID and app set ID; your IP address, from which Google estimates an approximate location (such as your country); ad interactions (ads shown, taps, video completions); device and app information (phone model, Android version, language); and diagnostics such as crash logs of the ads SDK. Where the law requires it (for example in the EEA and the UK), the game shows Google's consent form before personalised ads are used, and you can change your choice later from the game's Settings. You can reset or delete your advertising ID in Android Settings &gt; Privacy &gt; Ads. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
 <h2>3. Google Analytics for Firebase</h2>
-<p>The app uses Google Analytics for Firebase to count a few game events (app opened, level finished, ads) so we can see whether players enjoy the game and to measure our own ad campaigns. Firebase collects the app instance ID, device and app information, approximate location from the IP address, and these events. It does not receive your name or email. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The game has no in-app purchases.</p>
+<p>The app uses Google Analytics for Firebase to count a few game events (app opened, level finished, ads) so we can see whether players enjoy the game and to measure our own ad campaigns. Firebase collects the app instance ID, device and app information, approximate location from the IP address, and these events. It does not receive your name or email. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
 <h2>4. Anonymous game statistics</h2>
 <p>To improve the game, the app sends anonymous statistics over HTTPS to our server at mb-brands.com: a random anonymous code created by the app on your phone, the phone model, the country from your phone's language setting, the app version, and how you play (levels started and finished, session length, ads shown or missed, errors). It does not include your name, email, advertising ID or precise location. These statistics are kept for up to 24 months and are used only by us, never sold.</p>
 
+<h2>4a. In-app purchases (Google Play Billing)</h2>
+<p>Optional purchases (gems, a Starter Pack, Remove Ads) are paid through Google Play; we never see your card or payment details. After a purchase the app sends our server the product, price and currency, the Google Play order number and purchase token, the anonymous code and the app version, so we can check the purchase and help you if something goes wrong. These records are kept for up to 24 months.</p>
+
+<h2>4b. Challenge a friend</h2>
+<p>If you tap "Challenge a friend", the app makes a random invite code (for example Souq1234) and a random secret on your phone and registers them with our server, then opens WhatsApp (or the share menu) with a Google Play link that carries your code. When a friend installs the game from that link and wins a level, our server counts it once so both of you get a gift. We store only the code, a one-way hash of the secret and a hashed device code; no names, phone numbers or contacts. You choose who receives the message.</p>
+
 <h2>5. Reminders</h2>
-<p>If you tap "Remind me", the app asks Android for permission to show one local notification a day (for example "your daily gift is ready"). It is planned on your phone; nothing is sent to us.</p>
+<p>If you tap "Remind me" (or turn reminders on in Settings), the app asks Android for permission to show one local notification a day (for example "your daily gift is ready"). It is planned on your phone; nothing is sent to us.</p>
 
 <h2>6. Children</h2>
 <p>The app is intended for players aged 13 and over and is not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information, contact us and we will delete it.</p>
@@ -59,7 +65,9 @@ h1{font-size:1.6em;margin:.2em 0}h2{font-size:1.15em;margin-top:1.6em}
 <ul>
 <li>لا يوجد حساب، ولا نجمع اسمك أو بريدك أو رقمك أو موقعك الدقيق. تقدّمك محفوظ على هاتفك فقط.</li>
 <li>الإعلانات عبر Google AdMob، الذي يستخدم مُعرّف الإعلانات وعنوان IP لتقدير الدولة وبيانات التفاعل مع الإعلانات.</li>
-<li>نستخدم Google Analytics for Firebase لعدّ أحداث اللعب (فتح اللعبة، إنهاء مرحلة، الإعلانات). لا توجد مشتريات داخل اللعبة.</li>
+<li>نستخدم Google Analytics for Firebase لعدّ أحداث اللعب (فتح اللعبة، إنهاء مرحلة، الإعلانات).</li>
+<li>المشتريات الاختيارية (جواهر، باقة البداية، شيل الإعلانات) تتم عبر Google Play؛ لا نرى بيانات بطاقتك. نحفظ المنتج والسعر ورقم الطلب ورمز الشراء للتحقق من الشراء.</li>
+<li>«تحدّى صاحبك» ينشئ كود دعوة عشوائيًا ويرسل رابط جوجل بلاي عبر واتساب. نحفظ الكود فقط لنعطي هدية لك ولصاحبك، بدون أسماء أو أرقام.</li>
 <li>نرسل إحصاءات لعب مجهولة الهوية إلى خادمنا (رمز عشوائي، طراز الهاتف، الدولة، عدد المراحل) بدون اسم أو بريد.</li>
 <li>اللعبة لمن هم 13 سنة فأكثر. لا نبيع أي بيانات.</li>
 <li>للتواصل: <a href="mailto:mohamedahmw21@gmail.com">mohamedahmw21@gmail.com</a></li>
